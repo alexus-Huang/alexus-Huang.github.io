@@ -216,6 +216,60 @@ figure {
   margin-bottom: 10px;
 }
 
+/* Badminton gear */
+.gear-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.broken {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-radius: 20px;
+  padding: 4px 14px;
+  font-size: 14px;
+}
+
+.broken strong {
+  color: inherit;
+  font-weight: 700;
+}
+
+#gear {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+  gap: 12px;
+  margin: 12px 0 32px;
+}
+
+.gear-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.gear-photo {
+  aspect-ratio: 1;
+  margin-bottom: 4px;
+  border-radius: 8px;
+  font-size: 10px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.gear-photo img {
+  object-fit: contain;
+  background: #fff;
+}
+
 /* Volunteering */
 #volunteering ul {
   list-style: disc;

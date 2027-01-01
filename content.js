@@ -8,19 +8,32 @@ const PHOTO_CARDS = [
   { photo: "images/about-4.jpg", date: "Add date", place: "Add place", caption: "" },
 ];
 
-// Newest first. Colors: blue, yellow, green, red
+// Newest first
 const TIMELINE = [
-  { title: "UC Santa Cruz (Baskin Engineering)", role: "Undergraduate Student Researcher", dates: "2026 – Present", color: "blue",
+  { title: "UC Santa Cruz (Baskin Engineering)", role: "Undergraduate Student Researcher", dates: "2026 – Present",
     points: [
       "Annotated 200 generative AI prompts on non-consensual intimate imagery (NCII) and deepfake risks to support PhD research on AI safety and moderation policy",
       "Built a Python/SSLyze scanner to study which TLS cipher suites popular websites offer, and analyzed the results with pandas",
     ] },
-  { title: "UC Santa Cruz (Baskin Engineering)", role: "Undergraduate Group Tutor", dates: "Sep 2026 – Dec 2026", color: "green",
+  { title: "UC Santa Cruz (Baskin Engineering)", role: "Undergraduate Group Tutor", dates: "Sep 2026 – Dec 2026",
     points: ["Tutored 30 students in CSE 20 (Beginning Programming in Python) over 20 two-hour sessions, covering loops, functions, conditionals and debugging"] },
-  { title: "UC Santa Cruz (Baskin Engineering)", role: "Reader", dates: "Sep 2026 – Dec 2026", color: "red",
+  { title: "UC Santa Cruz (Baskin Engineering)", role: "Reader", dates: "Sep 2026 – Dec 2026",
     points: ["Graded assigned questions on all 157 CSE 20 midterms and the final, using a consistent rubric for fair scoring"] },
-  { title: "University of California, Santa Cruz", role: "B.S. Computer Science", dates: "2025 – 2029 (expected)", color: "yellow",
-      points: ["Coursework: machine learning, programming abstractions (Python), computer systems and assembly, linear algebra, discrete math"] },
+  { title: "University of California, Santa Cruz", role: "B.S. Computer Science", dates: "2025 – 2029 (expected)",
+    points: ["Coursework: machine learning, programming abstractions (Python), computer systems and assembly, linear algebra, discrete math"] },
+];
+
+// Badminton gear (shown in this order)
+const STRINGS_BROKEN = 10;
+
+const GEAR = [
+  { name: "Yonex Astrox 100ZZ", detail: "Racket · Kurenai · 2021", photo: "images/racket.jpg" },
+  { name: "Yonex Power Cushion Eclipsion Z3 Wide", detail: "Shoes · White/Black · 2023", photo: "images/shoes-eclipsion.jpg" },
+  { name: "Yonex Power Cushion Cascade Drive", detail: "Shoes · Unisex, Bright Red · 2022", photo: "images/shoes-cascade.jpg" },
+  { name: "Yonex BG66F", detail: "String", photo: "images/string-bg66f.jpg" },
+  { name: "Yonex BG66Ultimax", detail: "String", photo: "images/string-bg66um.jpg" },
+  { name: "Yonex BG80", detail: "String", photo: "images/string-bg80.jpg" },
+  { name: "Yonex Exbolt65", detail: "String", photo: "images/string-exbolt65.jpg" },
 ];
 
 const PROJECTS = [
